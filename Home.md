@@ -10,4 +10,4 @@ Click [here]() for FAQ.
 
 Or, [contact us](mailto:lol@lol.lol).
 
-DIYRotate was created by Alex Chen, with significant help from [@sixtycycles](https://github.com/sixtycycles) and funding/vision from Prof. Jonathan Aurnou's [DIYnamics project](https://diynamics.github.io/).
+DIYRotate was created by Alex Chen, with significant help from [@sixtycycles](https://github.com/sixtycycles) and funding/vision from Professor Jonathan Aurnou's [DIYnamics project](https://diynamics.github.io/).
