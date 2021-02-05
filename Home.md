@@ -7,5 +7,7 @@ Need a video to test out DIYRotate? Here's [one](https://github.com/OrangeRoof/d
 Click [here](https://lol.lol) for a full text and image guide to DIYRotate.  
 Click [here](https://youtu.be/u6OoYdrYZ0o) for a video tutorial.  
 Click [here]() for FAQ.  
-  
+
 Or, [contact us](mailto:lol@lol.lol).
+
+DIYRotate was created by Alex Chen, with significant help from [@sixtycycles](https://github.com/sixtycycles) and funding/vision from Prof. Jonathan Aurnou's [DIYnamics project](https://diynamics.github.io/).
